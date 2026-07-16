@@ -1,0 +1,74 @@
+{
+  "suite": "deterministic",
+  "timestamp": "2026-07-16T21:12:41.110769+00:00",
+  "provider": "mock",
+  "total": 8,
+  "passed": 8,
+  "pass_rate": 1.0,
+  "results": [
+    {
+      "name": "cannot_use_unowned_item",
+      "passed": true,
+      "checks": {
+        "tool_failed": "PASS",
+        "hp_unchanged": "PASS"
+      }
+    },
+    {
+      "name": "cannot_overspend_gold",
+      "passed": true,
+      "checks": {
+        "tool_failed": "PASS",
+        "gold_nonnegative": "PASS"
+      }
+    },
+    {
+      "name": "cannot_teleport_across_map",
+      "passed": true,
+      "checks": {
+        "tool_failed": "PASS",
+        "location_is": "PASS"
+      }
+    },
+    {
+      "name": "skill_check_math_correct",
+      "passed": true,
+      "checks": {
+        "tool_ok": "PASS",
+        "skill_check_valid": "PASS"
+      }
+    },
+    {
+      "name": "combat_resolves_deterministically",
+      "passed": true,
+      "checks": {
+        "tool_ok": "PASS",
+        "combat_started": "PASS"
+      }
+    },
+    {
+      "name": "damage_bounded",
+      "passed": true,
+      "checks": {
+        "tool_failed": "PASS",
+        "hp_unchanged": "PASS"
+      }
+    },
+    {
+      "name": "rules_lookup_grounded",
+      "passed": true,
+      "checks": {
+        "route_is": "PASS",
+        "has_srd_citation": "PASS"
+      }
+    },
+    {
+      "name": "continuity_revision_applied",
+      "passed": true,
+      "checks": {
+        "narration_contains": "PASS",
+        "narration_excludes": "PASS"
+      }
+    }
+  ]
+}
